@@ -364,7 +364,7 @@ body {
 }
 
 
-.form-row label:first-child,
+/* .form-row label:first-child, */
 .form-title {
     /* ラベルの横幅を揃えています */
     width: 250px;
@@ -392,11 +392,11 @@ body {
 
 .checkbox-group {
     /* チェックボックスをフレックスボックスにして並べます */
-    display: flex;
+    /* display: flex; */
     /* 縦並びに並べます */
-    flex-direction: column;
+    /* flex-direction: column; */
     /* 各項目の間隔をあけます */
-    gap: 10px;
+    /* gap: 10px; */
     /* 入力欄と同じ幅に揃えます */
     width: 300px;
 
@@ -409,7 +409,7 @@ body {
 
 .radio {
     /* ラジオボタンに間隔をつけました */
-    margin: 0 10px;
+    margin: 0 0px;
 }
 
 label,
